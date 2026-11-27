@@ -42,7 +42,7 @@
 
 | 文件名 | 大小 | SHA-256 | 说明 |
 |---|---:|---|---|
-| `SinSentenceAndEnd.tmod` | `178.81 MiB` (`187,493,970` 字节) | `6909ce8df968369bc8fd900308dbc61d679ccdeae63cba17d98e108df11ca539` | 主模组本体（独立可玩） |
+| `SinSentenceAndEnd.tmod` | `178.81 MiB` (`187,494,036` 字节) | `492568df73753c115bd8c42e7f9ed6e3f56123896524999c40727336de90adca` | 主模组本体（独立可玩） |
 | `SinPunishmentMusic.tmod` | `70.76 MiB` (`74,192,149` 字节) | `c117ce40d900ab96d41d6b5960f5d22748920d669821e0ae9e7d8fc16c593e5e` | 官方可选配乐包（52 音轨 + 52 音乐盒） |
 
 下载后可使用 Releases 中的 `SHA256SUMS.txt` 核对文件完整性。
